@@ -1,0 +1,17 @@
+v2.1 revision D: subject-cluster bootstrap CIs (B=2000, seed=20261129)
+results_long_excluded: 126252 rows, 36 subjects, 67 records
+cells: 228 -> bootstrap_ci_cells.csv
+contrasts: 8 -> bootstrap_ci_contrasts.csv
+window control: 9 metrics -> bootstrap_ci_window.csv
+flip CIs: 30 -> bootstrap_ci_flip.csv; paired contrasts: 15 -> bootstrap_ci_flip_contrast.csv
+
+== README 核对（点估计应与已发布数字一致，容差 = 报告舍入）==
+HF M1 5% 2s (README 62.5)    got 62.49  expect 62.50  OK
+HF M1 5% 10s (README 5.2)    got 5.22  expect 5.20  OK
+LF M1 5% 2s (README 151.0)   got 151.02  expect 151.00  OK
+window LF (README 43.5)      got 43.53  expect 43.50  OK
+flip M1 LF/HF 5% (README 29.6) got 29.57  expect 29.60  OK
+flip M1 HF 5% (README 14.0)  got 13.98  expect 14.00  OK
+all checks passed: True
+
+total 31s

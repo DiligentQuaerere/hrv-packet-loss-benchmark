@@ -115,5 +115,5 @@ python src/bootstrap_ci.py          # 受试者聚类自助置信区间（约 30
 
 ## 10. 创作相关模型
 
-- Qwen4.0max
-- GLM 5.3flash
+- Qwen-4.0-Max
+- GLM-5.3-flash

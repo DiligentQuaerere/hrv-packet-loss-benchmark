@@ -1,0 +1,13 @@
+# 数据（自行从 PhysioNet 下载，不入库）
+data/
+*.npy
+
+# 中间产物
+__pycache__/
+*.pyc
+.venv/
+out/
+out_v2/
+dist/
+results_long*.csv
+*.tmp
